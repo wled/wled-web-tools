@@ -18,7 +18,7 @@
     "author": "@dedehai",
     "source": "https://github.com/DedeHai/WLED-Tools",
     "desc": "Stream videos and generate animated GIFs",
-    "ver": "0.92",
+    "ver": "1.0",
     "wled_min": "16.0"
   },
   {
